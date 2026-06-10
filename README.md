@@ -2,7 +2,7 @@ I am a third-year Undergrad, and have spent the last couple of years obsessing o
 
 
 
-My foundation is built on heavy-duty problem solving. I’ve tackled over 600 DSA problems across Codeforces and Codechef, which has been a masterclass in logic. I enjoy digging into the "why" behind codes—whether that's the elegance of Number Theory,  Graph Theory, or Dynamic Programming.
+My foundation is built on heavy-duty problem solving. I’ve tackled over 800 DSA problems across Codeforces and Codechef, which has been a masterclass in logic. I enjoy digging into the "why" behind codes—whether that's the elegance of Number Theory,  Graph Theory, or Dynamic Programming.
 
 
 
